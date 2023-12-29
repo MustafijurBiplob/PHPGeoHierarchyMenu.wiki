@@ -17,7 +17,7 @@ Follow these steps to install PHPGeoHierarchyMenu in your web project:
 
 Step 1: Download or Clone the Repository
 You can either download the ZIP file or use Git to clone the repository to your local machine.
-git clone https://github.com/your-username/php-geo-dropdown.git
+git clone  https://github.com/MustafijurBiplob/PHPGeoHierarchyMenu.git
 ----------------------------------------------------------------------------------------------------------
 Step 2: Navigate to the Project Directory
 cd php-geo-dropdown
